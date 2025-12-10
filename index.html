@@ -4,190 +4,151 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Wesley Pets</title>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="layout-wrapper">
-      <header class="top-header">
-        <div class="header-body">
-          <input type="checkbox" id="menu-toggle" class="menu-toggle" />
-          <label for="menu-toggle" class="burger-button">
-            <span></span> <span></span> <span></span>
-          </label>
-          <h2 class="brand-logo"><a href="#">Wesley Pets</a></h2>
-          <nav class="main-navigation">
-            <label for="menu-toggle" class="nav-close"></label>
+    <div class="page-wrapper">
+      <header class="section">
+        <button class="nav-burger">
+          <img src="assets/burger.svg" alt="menu button" />
+        </button>
+        <div class="header-title"><h2>Wesley Pets</h2></div>
+        <div class="nav-desktop">
+          <nav>
             <ul>
               <li><a href="#">Shop</a></li>
               <li><a href="#">About</a></li>
               <li><a href="#">Contact</a></li>
             </ul>
           </nav>
-          <a href="#" class="cart-button">
-            <img src="./assets/CART.png" alt="Cart" class="cart-icon" />
-            <span class="cart-number">0</span>
-          </a>
         </div>
-        <div class="header-divider"></div>
+        <div class="header-cart">
+          <button class="cart-button">
+            <img src="assets/Cart shopping.svg" alt="" />
+          </button>
+          <p>0</p>
+        </div>
       </header>
+      <hr />
       <main>
-        <section class="intro">
-          <div class="section-wrapper intro-wrapper">
-            <div class="intro-content">
-              <div class="intro-text">
-                <h1 class="intro-title">
-                  The collar everyone's been talking about
-                </h1>
-              </div>
+        <section class="hero-section section">
+          <div class="hero-text">
+            <h1>The collar everyone's been talking about</h1>
+          </div>
+          <img src="assets/Img1.webp" alt="" />
+        </section>
+        <section class="intro-section section">
+          <div>
+            <h1>Welcome to the <br />Wesley pack</h1>
+          </div>
+          <div class="intro-text">
+            <p>
+              It all begins with an idea. Maybe you want to launch a business.
+              Maybe you want to turn a hobby into something more. Or maybe you
+              have a creative project to share with the world.
+            </p>
+            <button class="btn">Learn More</button>
+          </div>
+        </section>
+        <section class="intro-gallery section">
+          <div class="intro-gallery-left">
+            <img src="assets/Img2.webp" alt="" />
+          </div>
+          <div class="intro-gallery-right">
+            <img src="assets/Img3.webp" alt="" />
+            <h3>Iris collar</h3>
+            <h3>$25.99</h3>
+          </div>
+        </section>
+        <section class="shop-section">
+          <div class="shop-intro">
+            <h2>Shop the Essentials</h2>
+            <button class="btn">Shop All</button>
+          </div>
+          <div class="product-grid">
+            <div class="product-card">
+              <img src="assets/Img4.webp" alt="" />
+              <h2>Mitzy harness</h2>
+              <h2>$40.00</h2>
+            </div>
+            <div class="product-card">
+              <img src="assets/Img5.webp" alt="" />
+              <h2>Campi leash</h2>
+              <h2>$35.00</h2>
+            </div>
+            <div class="product-card">
+              <img src="assets/Img6.webp" alt="" />
+              <h2>Linda baggie carrier</h2>
+              <h2>$15.00</h2>
             </div>
           </div>
         </section>
-        <section class="large-photo">
-          <div class="large-photo-crop">
-            <img src="./assets/Img1.webp" alt="Dog" />
-          </div>
-        </section>
-        <section class="about" id="about">
-          <div class="about-wrapper">
-            <h2 class="about-title">Welcome to the Wesley pack</h2>
-            <div class="about-right">
-              <p>
-                It all begins with an idea. Maybe you want to launch a business.
-                Maybe you want to turn a hobby into something more. Or maybe you
-                have a creative project to share with the world.
-              </p>
-              <button class="about-button" type="button">Learn More</button>
+        <section class="review-section section">
+          <video autoplay muted loop playsinline class="review-bg-video">
+            <source src="assets/Video.mp4" type="video/mp4" />
+          </video>
+          <div class="review-content">
+            <div class="review-left">
+              <h3 class="visually-hidden">What Our Customers Are Saying</h3>
+              <img src="assets/Img7.webp" alt="" />
             </div>
-          </div>
-        </section>
-        <section class="highlight-product">
-          <div class="highlight-inner">
-            <div class="highlight-left">
-              <img src="./assets/Img2.webp" alt="Dog" />
-            </div>
-            <div class="highlight-right">
-              <div class="highlight-product-card">
-                <a href="#" class="item-link">
-                  <div class="highlight-product-image">
-                    <img src="./assets/Img3.webp" alt="Iris collar" />
-                  </div>
-                </a>
-                <h3><a href="#" class="item-link">Iris collar</a></h3>
-                <p class="item-price">$25.00</p>
-              </div>
-            </div>
-          </div>
-        </section>
-        <section class="store" id="shop">
-          <div class="section-wrapper store-wrapper">
-            <div class="store-heading">
-              <h2>Shop the Essentials</h2>
-              <a href="#" class="store-all-link">Shop All</a>
-            </div>
-            <div class="items-grid">
-              <article class="item-card">
-                <a href="#" class="item-link">
-                  <div class="item-image">
-                    <img src="./assets/Img4.webp" alt="Green harness" />
-                  </div>
-                </a>
-                <h3><a href="#" class="item-link">Green harness</a></h3>
-                <p class="item-price">$25.00</p>
-              </article>
-              <article class="item-card">
-                <a href="#" class="item-link">
-                  <div class="item-image">
-                    <img src="./assets/Img5.webp" alt="Orange leash" />
-                  </div>
-                </a>
-                <h3><a href="#" class="item-link">Mitzy harness</a></h3>
-                <p class="item-price">$40.00</p>
-              </article>
-              <article class="item-card">
-                <a href="#" class="item-link">
-                  <div class="item-image">
-                    <img src="./assets/Img6.webp" alt="Purple baggie carrier" />
-                  </div>
-                </a>
-                <h3><a href="#" class="item-link">Purple baggie carrier</a></h3>
-                <p class="item-price">$35.00</p>
-              </article>
-            </div>
-          </div>
-        </section>
-        <section class="review">
-          <div class="section-wrapper review-wrapper">
-            <div class="review-image">
-              <img src="./assets/Img7.webp" alt="Black Dog" />
-            </div>
-            <div class="review-text">
-              <p class="review-eyebrow">What Our Customers Are Saying</p>
-              <h3>
+            <div class="review-right">
+              <h3>What Our Customers Are Saying</h3>
+              <h1>
                 “Easily the cutest dog gear around. I got the leash for my dog
-                and always get compliments when we’re out on walks.”
-              </h3>
-              <p class="review-name">— June Greyhound</p>
-            </div>
-          </div>
-        </section>
-        <section class="social-photos">
-          <div class="section-wrapper social-photos-wrapper">
-            <div class="social-heading">
-              <h2>
-                Follow us on
-                <a href="#" class="social-link" target="_blank">Instagram</a>
-              </h2>
-              <p>Your pup could be featured!</p>
-            </div>
-            <div class="social-grid">
-              <div class="social-item">
-                <img src="./assets/Img8.webp" alt="Instagram 1" />
-              </div>
-              <div class="social-item">
-                <img src="./assets/Img9.webp" alt="Instagram 2" />
-              </div>
-              <div class="social-item">
-                <img src="./assets/Img10.webp" alt="Instagram 3" />
-              </div>
-              <div class="social-item">
-                <img src="./assets/Img11.webp" alt="Instagram 4" />
-              </div>
+                and always get compliments when we're out on walks.”
+              </h1>
+              <h4>-June Labrador</h4>
             </div>
           </div>
         </section>
       </main>
-      <footer class="site-footer" id="contact">
-        <div class="section-wrapper site-footer-wrapper">
-          <div class="site-footer-col site-footer-brand">
-            <h3>Wesley Pets</h3>
-            <div class="footer-social-icons">
-              <a href="#">
-                <img src="./assets/instagram.svg" alt="Instagram" />
-              </a>
-              <a href="#">
-                <img src="./assets/facebook.svg" alt="Facebook" />
-              </a>
+      <footer class="footer-content section">
+        <section class="footer-heading">
+          <h1>
+            Follow us on
+            <a class="footer-instagram-link" href="#">Instagram</a>
+          </h1>
+          <h3>Your pup could be featured!</h3>
+        </section>
+        <section class="footer-gallery">
+          <div class="footer-gallery-item">
+            <img src="assets/Img8.webp" alt="" />
+          </div>
+          <div class="footer-gallery-item">
+            <img src="assets/Img9.webp" alt="" />
+          </div>
+          <div class="footer-gallery-item">
+            <img src="assets/Img10.webp" alt="" />
+          </div>
+          <div class="footer-gallery-item">
+            <img src="assets/Img11.webp" alt="" />
+          </div>
+        </section>
+        <section class="footer-info-section">
+          <div class="footer-brand">
+            <h2>Wesley Pets</h2>
+            <div class="footer-socials">
+              <a href="#"><img src="assets/instagram.svg" alt="" /></a>
+              <a href="#"><img src="assets/facebook.svg" alt="" /></a>
             </div>
           </div>
-          <div class="site-footer-col site-footer-links">
+          <div class="footer-links">
             <ul>
               <li><a href="#">FAQ</a></li>
-              <li><a href="#">Contact</a></li>
-              <li><a href="#">Gift Card</a></li>
+              <li><a href="#">Contacts</a></li>
+              <li><a href="#">Gift Cards</a></li>
             </ul>
+            <h4 class="footer-hidden-text">Made with hopes of good grade.</h4>
           </div>
-          <div class="site-footer-col site-footer-newsletter">
-            <p>Get updates about new products and discounts.</p>
-            <div class="site-footer-form">
-              <input type="email" placeholder="Email Address" />
-              <button class="site-footer-btn" type="button">Sign Up</button>
-            </div>
+          <div class="footer-newsletter">
+            <h3>Get updates about new products and discounts</h3>
+            <form class="newsletter">
+              <input placeholder="Email Address" />
+              <button class="btn">Sign Up</button>
+            </form>
           </div>
-        </div>
+        </section>
       </footer>
     </div>
   </body>
